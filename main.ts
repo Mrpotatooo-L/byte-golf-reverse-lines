@@ -1,0 +1,1 @@
+const fs=require("fs");function flipLine(line){const hasCr=line.endsWith("\r");const body=hasCr?line.slice(0,-1):line;const flipped=[...body].reverse().join("");return hasCr?flipped+"\r":flipped;}const wholeInput=fs.readFileSync(0,"utf8");process.stdout.write(wholeInput.split("\n").map(flipLine).join("\n"));
